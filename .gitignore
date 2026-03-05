@@ -1,0 +1,23 @@
+# Personal Data — NEVER commit
+data/
+output/
+
+# Raw migration script
+_restructure.py
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.egg-info/
+*.resolved
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Gemini/Antigravity agent files
+.gemini/
