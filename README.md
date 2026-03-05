@@ -1,6 +1,6 @@
-# ChatGPT Digital Twin
+# ChatGPT Memory Extractor
 
-A pipeline for building a **Digital Twin** — a structured psychological and intellectual profile — from your ChatGPT conversation history.
+A Python pipeline that transforms massive ChatGPT data exports into a structured Markdown Data Lake and semantic Vector Database. It extracts a persistent memory and identity graph from your conversation history.
 
 ## What This Project Does
 
